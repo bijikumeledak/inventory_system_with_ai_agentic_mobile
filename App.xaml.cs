@@ -1,4 +1,4 @@
-﻿namespace InventorySystem;
+namespace InventorySystem;
 
 public partial class App : Application
 {
